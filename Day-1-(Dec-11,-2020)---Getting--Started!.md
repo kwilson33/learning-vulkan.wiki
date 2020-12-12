@@ -15,7 +15,6 @@ Reading around online, mostly on the [Vulkan subreddit](https://www.reddit.com/r
  
 # Resources I'm Planning On Using
 I searched around for a bit on Google and eventually settled on [this website](https://www.jeremyong.com/c++/vulkan/graphics/rendering/2018/03/26/how-to-learn-vulkan/) for getting started. This website lays things out clearly for how to learn Vulkan, and provides links to sites I should bookmark, which I went ahead and did. A lot of those sites were ones I had come across earlier. I also like how the website straight out tells you to install the Vulkan SDK. A few others didn't even mention that! 
-![picture from tutorial website](https://i.imgur.com/AqOTlL0.jpeg)
 
 
 # Progress Today (and major takeaways)
