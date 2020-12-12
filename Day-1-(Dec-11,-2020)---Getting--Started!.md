@@ -21,7 +21,8 @@ I searched around for a bit on Google and eventually settled on [this website](h
 The [guide I'm using](https://www.jeremyong.com/c++/vulkan/graphics/rendering/2018/03/26/how-to-learn-vulkan/) recommends to start with either a tutorial from Intel, or the official guide. After skimming through both the [Intel Vulkan tutorial](https://software.intel.com/content/www/us/en/develop/articles/api-without-secrets-introduction-to-vulkan-preface.html) and the [official Vulkan tutorial](https://vulkan-tutorial.com/en/Overview), I decided to go with the official tutorial. That's because the Intel one was hard for me to figure out where to start. It seemed I needed to download a bunch of code, but I'd rather start from scratch. Today, I read through these pages
 * [Intro](https://vulkan-tutorial.com/Introduction)
 * [Overview](https://vulkan-tutorial.com/en/Overview)
-* [Development Environment](https://vulkan-tutorial.com/Development_environment)
+* [Development environment](https://vulkan-tutorial.com/Development_environment)
+* [Drawing a triangle --> Setup --> Base code](https://vulkan-tutorial.com/Drawing_a_triangle/Setup/Base_code) 
 
 ## Here are some major takeaways
 ### 1. Steps to draw a triangle (from Vulkan tutorial Overview page)
@@ -45,9 +46,9 @@ The [guide I'm using](https://www.jeremyong.com/c++/vulkan/graphics/rendering/20
 * [GLFW](https://www.glfw.org/download.html) is required because, quoting from the guide _"Vulkan by itself is a platform agnostic API and does not include tools for creating a window to display the rendered results. To benefit from the cross-platform advantages of Vulkan and to avoid the horrors of Win32, we'll use the GLFW library to create a window, which supports Windows, Linux and MacOS."_
 * [GLM](https://github.com/g-truc/glm/releases) is required because, quoting again from the guide _"Unlike DirectX 12, Vulkan does not include a library for linear algebra operations, so we'll have to download one. GLM is a nice library that is designed for use with graphics APIs and is also commonly used with OpenGL."_
 
-
+### 4. Going slow and commenting is really helping. I got a good start today, but went pretty slow especially when I got [here](https://vulkan-tutorial.com/Drawing_a_triangle/Setup/Base_code)
 
 
 
 # See ya!
-So, that's it for today. I'm not sure whether I'll keep daily updates or not, or how long I'll keep this going. I often have trouble keeping motivated on a project for more than a few days if it's not for school or work, and thought keeping in-depth track would help, so we'll see! I'll get started on creating some files and looking at some Vulkan code.
+So, that's it for today. I'm really happy with where I got today... I'm able to actually create a window using GLFW and Vulkan! I didn't know anything about that (GLFW especially) today, so I'm glad with anything small.I'm not sure whether I'll keep daily updates or not, or how long I'll keep this going. I often have trouble keeping motivated on a project for more than a few days if it's not for school or work, and thought keeping in-depth track would help, so we'll see! I'll get started on creating some files and looking at some Vulkan code.
