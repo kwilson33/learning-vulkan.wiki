@@ -24,7 +24,7 @@ The [guide I'm using](https://www.jeremyong.com/c++/vulkan/graphics/rendering/20
 * [Development Environment](https://vulkan-tutorial.com/Development_environment)
 
 ## Here are some major takeaways
-### 1. Steps to draw a triangle.
+### 1. Steps to draw a triangle (from Vulkan tutorial Overview page)
 
 
     Create a VkInstance
