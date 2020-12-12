@@ -1,0 +1,21 @@
+# Getting Started
+
+I decided to start learning Vulkan for a few reasons.
+
+1. Learn more about Graphics APIs. The only experience with Computer Graphics is an intro class I took at UW-Madison (CS559).
+
+1. I want to get my foot in the Computer Graphics industry. As of writing this, I have one semester left at UW-Madison for two majors, Computer Engineering and Computer Science. As I looked back on all I've done at college, that class was the most fun and exciting for me to learn about. My previous student [work experiences](www.linkedin.com/in/kevin-d-wilson) had nothing to do with Graphics, but I'm not letting that deter me. I figure if I want to move away from my past path where I was focused on CPU Design, I should do it _now_ to see if I enjoy the industry as much as that one class, rather than live with regret never having tried.
+
+
+# A Little Background
+
+Reading around online, mostly on the [Vulkan subreddit](https://www.reddit.com/r/vulkan/), I realized that learning Vulkan is _hard_, especially with not much prior experience with Graphics APIs. In my one Computer Graphics class, we used an API called [Three.js](https://en.wikipedia.org/wiki/Three.js). This API is a cross-browser JavaScript library for web graphics using WebGL. This API is nowhere near as complicated as Vulkan (and uses JavaScript rather than C), but hey, at least I can say I've used one API! Plus, WebGL _is_ part of OpenGL, and Vulkan is the successor to OpenGL, so that should help a little too.
+
+***
+ 
+# Resources I'm Planning On Using
+I searched around for a bit on Google and eventually settled on [this website](https://www.jeremyong.com/c++/vulkan/graphics/rendering/2018/03/26/how-to-learn-vulkan/) for getting started. This website lays things out clearly for how to learn Vulkan, and provides links to sites I should bookmark, which I went ahead and did. A lot of those sites were ones I had come across earlier. I also like how the website straight out tells you to install the Vulkan SDK. A few others didn't even mention that! 
+![picture from tutorial website](https://i.imgur.com/AqOTlL0.jpeg)
+
+# See ya!
+So, that's it for today. I'm not sure whether I'll keep daily updates or not, or how long I'll keep this going. I often have trouble keeping motivated on a project for more than a few days if it's not for school or work, and thought keeping in-depth track would help, so we'll see! I'll get started on creating some files and looking at some Vulkan code. I'll be using VSCode for all of my development/learning.
