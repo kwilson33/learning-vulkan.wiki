@@ -17,5 +17,31 @@ Reading around online, mostly on the [Vulkan subreddit](https://www.reddit.com/r
 I searched around for a bit on Google and eventually settled on [this website](https://www.jeremyong.com/c++/vulkan/graphics/rendering/2018/03/26/how-to-learn-vulkan/) for getting started. This website lays things out clearly for how to learn Vulkan, and provides links to sites I should bookmark, which I went ahead and did. A lot of those sites were ones I had come across earlier. I also like how the website straight out tells you to install the Vulkan SDK. A few others didn't even mention that! 
 ![picture from tutorial website](https://i.imgur.com/AqOTlL0.jpeg)
 
+
+# Progress Today (and major takeaways)
+After skimming through both the [Intel Vulkan tutorial](https://software.intel.com/content/www/us/en/develop/articles/api-without-secrets-introduction-to-vulkan-preface.html) and the [official Vulkan tutorial](https://vulkan-tutorial.com/en/Overview), I decided to go with the offical tutorial. That's because the Intel one was hard for me to figure out where to start. It seemed I needed to download a bunch of code, but I'd rather start from scratch. Today, I read through these pages
+* [Intro](https://vulkan-tutorial.com/Introduction)
+* [Overview](https://vulkan-tutorial.com/en/Overview)
+* [Development Environment](https://vulkan-tutorial.com/Development_environment)
+
+## Here are some major takeaways
+### 1. Steps to draw a triangle.
+
+
+    Create a VkInstance
+    Select a supported graphics card (VkPhysicalDevice)
+    Create a VkDevice and VkQueue for drawing and presentation
+    Create a window, window surface and swap chain
+    Wrap the swap chain images into VkImageView
+    Create a render pass that specifies the render targets and usage
+    Create framebuffers for the render pass
+    Set up the graphics pipeline
+    Allocate and record a command buffer with the draw commands for every possible swap chain image
+    Draw frames by acquiring images, submitting the right draw command buffer and returning the images back to the swap chain
+
+### 2. Have to use Visual Studio instead of VSCode. Bummer.
+
+
+
 # See ya!
-So, that's it for today. I'm not sure whether I'll keep daily updates or not, or how long I'll keep this going. I often have trouble keeping motivated on a project for more than a few days if it's not for school or work, and thought keeping in-depth track would help, so we'll see! I'll get started on creating some files and looking at some Vulkan code. I'll be using VSCode for all of my development/learning.
+So, that's it for today. I'm not sure whether I'll keep daily updates or not, or how long I'll keep this going. I often have trouble keeping motivated on a project for more than a few days if it's not for school or work, and thought keeping in-depth track would help, so we'll see! I'll get started on creating some files and looking at some Vulkan code.
