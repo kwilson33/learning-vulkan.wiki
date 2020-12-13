@@ -4,7 +4,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 
 I am currently working through this page.
 * [Drawing a triangle --> Setup --> Validation layers](https://vulkan-tutorial.com/Drawing_a_triangle/Setup/Validation_layers)
-   * I am up to the **Message callbacks** section.
+   * I am up to the **Message callback** section.
 
 ## Here are some major takeaways
 ### 1. General pattern that object creation function parameters in Vulkan follow
