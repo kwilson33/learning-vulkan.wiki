@@ -3,6 +3,6 @@ This wiki contains my progress on my **Vulkan learning journey**, which I starte
 
 ***
 
-<img src="https://previews.123rf.com/images/diomedes66/diomedes660608/diomedes66060800241/495331-young-boy-studying.jpg" alt="learning-stock-photo" width="500"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Vulkan_RGB_Dec16.svg/1200px-Vulkan_RGB_Dec16.svg.png" alt="drawing" width="500"/>
+<img src="https://previews.123rf.com/images/diomedes66/diomedes660608/diomedes66060800241/495331-young-boy-studying.jpg" alt="learning-stock-photo" width="300"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Vulkan_RGB_Dec16.svg/1200px-Vulkan_RGB_Dec16.svg.png" alt="drawing" width="300"/>
 
