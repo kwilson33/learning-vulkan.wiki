@@ -1,5 +1,8 @@
 # Progress Today (and major takeaways)
 
+I made it through this page today of the [official Vulkan tutorial](https://vulkan-tutorial.com/Introduction).
+* [Drawing a triangle --> Setup --> Validation layers](https://vulkan-tutorial.com/Drawing_a_triangle/Setup/Validation_layers)
+
 ## Here are some major takeaways
 
 ### 1. Validation layers are pretty confusing. It wasn't until I got into **message callbacks* that I realized how deep they went. There is a lot that goes into getting them working, but they are very useful.
@@ -30,7 +33,15 @@ It's pretty cool though, because the way these values are setup allows for using
      // Message is important enough to show
 }
 ```
-
 To get this callback method to work, you have to explicitly tell Vulkan about it.  
 `VkDebugUtilsMessengerEXT debugMessenger;`  
 It definitely wasn't an understatement when I heard Vulkan was very verbose...
+
+### 2. Small progress feels good! All I got done today was getting validation layers and message callbacks to work, and that's not super exciting Computer Graphics stuff, _but_ at the end of it I was able to see that everything worked.
+
+# See ya!
+So, that's it for today. Third day of learning Vulkan. The validation layers tutorial took longer than expected, there was just so much to do to get it working, like having to explicitly load Vulkan functions into my program using proxy functions... something I've never had to do before for anything else. At the end of that tutorial I was able to see that not correctly deleting a Vulkan instance correctly creates a message callback that shows up in the console, as shown below.
+```shell
+
+```
+
