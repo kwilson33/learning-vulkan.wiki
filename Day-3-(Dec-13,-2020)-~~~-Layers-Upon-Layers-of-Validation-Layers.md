@@ -30,3 +30,7 @@ It's pretty cool though, because the way these values are setup allows for using
      // Message is important enough to show
 }
 ```
+
+To get this callback method to work, you have to explicitly tell Vulkan about it.  
+`VkDebugUtilsMessengerEXT debugMessenger;`  
+It definitely wasn't an understatement when I heard Vulkan was very verbose...
