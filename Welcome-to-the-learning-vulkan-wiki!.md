@@ -1,4 +1,3 @@
-# Welcome to the learning-vulkan wiki! 
 This wiki contains my progress on my **Vulkan learning journey**, which I started on **12/11/2020**. Use the sidebar or the footer below to easily navigate my pages. Enjoy!
 
 ***
