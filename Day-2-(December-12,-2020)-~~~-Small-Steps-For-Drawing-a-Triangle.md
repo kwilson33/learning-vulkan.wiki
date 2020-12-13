@@ -1,6 +1,10 @@
 # Progress Today (and major takeaways)
-I made it through these pages today in the [official Vulkan tutorial](https://vulkan-tutorial.com/Introduction).
+I made it through these pages today of the [official Vulkan tutorial](https://vulkan-tutorial.com/Introduction).
 * [Drawing a triangle --> Setup --> Instance](https://vulkan-tutorial.com/Drawing_a_triangle/Setup/Instance)
+
+I am currently working through this page.
+* [Drawing a triangle --> Setup --> Validation layers](https://vulkan-tutorial.com/Drawing_a_triangle/Setup/Validation_layers)
+   * I am up to the **Message callbacks** section.
 
 ## Here are some major takeaways
 ### 1. General pattern that object creation function parameters in Vulkan follow
@@ -19,3 +23,5 @@ I hadn't really used C++ in awhile before starting yesterday. I got stuck on som
 
 
 ***
+# See ya!
+So, that's it for today. Second day of learning Vulkan, and I'm learning a lot. It definitely is a lot of setup, but I will keep at it. My current Co-Op ends 12/18/2020, and then there's Winter Break (which ends 1/25/2021), so hopefully I stay motivated to keep working on this. So far, I think this is a great idea! I honestly don't think I'd have made it to Day 2 without keeping some sort of log like this.
