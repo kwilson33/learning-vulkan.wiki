@@ -11,7 +11,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
    * For example, some queues may only accept processing of compute commands.
 
 ### 2. You can create multiple logical devices from a single physical device. 
-* `Logical devices` are similar to instances and describe the features you want to use. The `physical device` I'm using is listed below, copied from my console where I printed it out.
+* `Logical devices` interface with `physical devices`. `Logical devices` are similar to instances and describe the features you want to use. The `physical device` I'm using is listed below, copied from my console where I printed it out.
 ```txt
 Physical device set to: AMD Radeon R9 200 / HD 7900 Series
 ```
