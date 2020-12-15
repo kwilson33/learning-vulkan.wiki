@@ -18,3 +18,4 @@ Physical device set to: AMD Radeon R9 200 / HD 7900 Series
 * `Logical devices` don't interact directly with `instances`.
 
 # See ya!
+Another day down. Four days in and things are finally starting to take shape. By creating a physical device and using a logical device to interface with it, I'm a few steps closer to actually doing fun graphics stuff! The pages on physical and logical devices were a breeze to get through compared to the validation layer stuff. My code (all in one file) was getting quite large, so I did a lot of reformatting and reorganizing so it's easier for me to scroll through. I finished the **Setup** section of **Drawing a triangle**, and now I'm on to the **Presentation** part, which doesn't look as long.
