@@ -15,6 +15,6 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 ```txt
 Physical device set to: AMD Radeon R9 200 / HD 7900 Series
 ```
-
+* `Logical devices` don't interact directly with `instances`.
 
 # See ya!
