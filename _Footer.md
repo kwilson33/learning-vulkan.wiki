@@ -2,3 +2,4 @@
 ##  [12/12/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-2-(December-12,-2020)-~~~-Small-Steps-For-Drawing-a-Triangle)
 ##  [12/13/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-3-(Dec-13,-2020)-~~~-Layers-Upon-Layers-of-Validation-Layers)
 ##  [12/14/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-4-(Dec-14,-2020)-~~~-Interfacing-with-Vulkan-Through-Physical-&-Logical-Devices)
+##  [12/17/2020 Progress](Day 5 (Dec 17, 2020) ~~~ Presenting Images to a Surface)
