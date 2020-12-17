@@ -30,6 +30,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
     * Surface format (color depth)
         * A surface format (`VkSurfaceFormatKHR `) is composed of `format` and `colorSpace` members. We would like the `format` to be `VK_FORMAT_B8G8R8A8_SRGB `, meaning 8 bits in that order for 32 bits per pixel, and is in the SRGB format. We would like the `colorSpace` to support the [SRGB color space](https://techterms.com/definition/srgb).
     * Presentation mode (conditions for "swapping" images to the screen)
+        * Arguably the most important setting, as it represents actual conditions for putting images on the screen. [Click here](https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Swap_chain#page_Presentation-mode) to see the 4 possible modes and their pros/cons.
     * Swap extent (resolution of images in swap chain)
 
 
