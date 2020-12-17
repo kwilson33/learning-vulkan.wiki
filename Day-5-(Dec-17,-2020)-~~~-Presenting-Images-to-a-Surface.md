@@ -32,6 +32,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
     * Presentation mode (conditions for "swapping" images to the screen)
         * Arguably the most important setting, as it represents actual conditions for putting images on the screen. [Click here](https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Swap_chain#page_Presentation-mode) to see the 4 possible modes and their pros/cons.
     * Swap extent (resolution of images in swap chain)
+        * This is the resolution of the images and it's almost always = to the resolution of the window that we're drawing to in pixels. GLFW uses 2 units when measuring sizes, pixels and screen coords. Vulkan works with pixels, so the swap chain extend must be specified in pixels as well. For high DPI displays like Apple Retina's display, the screen coords don't correspond to pixels (the resolution of the window in pixels will be > resolution in screen coords). So, we have to use `glfwGetFramebufferSize` to query the resolution of the window in pixel before matching it against the min and max image extent.
 
 
 
