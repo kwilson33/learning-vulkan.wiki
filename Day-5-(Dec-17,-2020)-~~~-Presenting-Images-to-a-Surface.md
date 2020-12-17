@@ -10,10 +10,16 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * To make a connection between the two, you need to use the WSI (Window System Integration) extensions.
 * The first WSI extension is `VK_KHR_surface`. It exposes a `VkSurfaceKHR` object that represents an abstract type of surface to present rendered images to.
 * GLFW has a function (`glfwCreateWindowSurface`) to take care of the filling in of the VkSurfaceKHR object. The creation is platform specific (as in Windows vs Mac vs Linux).
+
 ### 2. The window surface can influence physical device creation (as in what queue families the device needs).
 * It's possible that the queue family supporting drawing commands (called `graphicsFamily` in the tutorial code) doesn't overlap with queue family supporting presentation. If there are two separate queue families, this may change the possibilities for physical devices.
 * So, the window surface must be created right _after_ instance creation and _before_ physical device selection.
 
+### 3. Swap chains are essentially queues of images that are waiting to be presented to the screen.
+* Vulkan doesn't have the concept of a "default framebuffer", so it requires an infrastructure that will contain the buffers that will we will render to before we present them to the screen. This infrastructure in Vulkan is a swap chain.
+* The general purpose of a swap chain is to synchronize the presentation of images with the refresh rate of the screen.
+* **Render images --> swap chains (queue of images) --> present images to screen.**
+* Must check if physical device (ie. a GPU) is capable of presenting images directly to the screen by checking if the physical device allows the `VK_KHR_SWAPCHAIN_EXTENSION_NAME` extension (macro is defined as `VK_KHR_swapchain`)
 
 
 
