@@ -28,6 +28,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 ### 4. Even if a swap chain is adequate, there are varying  levels of adequate-ness for the best possible swap chain.
 * The 3 types of settings to consider are:
     * Surface format (color depth)
+        * A surface format (`VkSurfaceFormatKHR `) is composed of `format` and `colorSpace` members. We would like the `format` to be `VK_FORMAT_B8G8R8A8_SRGB `, meaning 8 bits in that order for 32 bits per pixel, and is in the SRGB format. We would like the `colorSpace` to support the [SRGB color space](https://techterms.com/definition/srgb).
     * Presentation mode (conditions for "swapping" images to the screen)
     * Swap extent (resolution of images in swap chain)
 
