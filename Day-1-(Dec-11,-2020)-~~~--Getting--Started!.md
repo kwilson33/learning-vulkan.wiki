@@ -17,7 +17,7 @@ Reading around online, mostly on the [Vulkan subreddit](https://www.reddit.com/r
 I searched around for a bit on Google and eventually settled on [this website](https://www.jeremyong.com/c++/vulkan/graphics/rendering/2018/03/26/how-to-learn-vulkan/) for getting started. This website lays things out clearly for how to learn Vulkan, and provides links to sites I should bookmark, which I went ahead and did. A lot of those sites were ones I had come across earlier. I also like how the website straight out tells you to install the Vulkan SDK. A few others didn't even mention that! 
 
 
-# Progress Today (and major takeaways)
+# Progress Today
 The [guide I'm using](https://www.jeremyong.com/c++/vulkan/graphics/rendering/2018/03/26/how-to-learn-vulkan/) recommends to start with either a tutorial from Intel, or the official guide. After skimming through both the [Intel Vulkan tutorial](https://software.intel.com/content/www/us/en/develop/articles/api-without-secrets-introduction-to-vulkan-preface.html) and the [official Vulkan tutorial](https://vulkan-tutorial.com/en/Overview), I decided to go with the official tutorial. That's because the Intel one was hard for me to figure out where to start. It seemed I needed to download a bunch of code, but I'd rather start from scratch. Today, I read through these pages
 * [Intro](https://vulkan-tutorial.com/Introduction)
 * [Overview](https://vulkan-tutorial.com/en/Overview)
