@@ -1,4 +1,4 @@
-# Progress Today (and major takeaways)
+# Progress Today
 
 I made it through this page today of the [official Vulkan tutorial](https://vulkan-tutorial.com/Introduction).
 * [Drawing a triangle --> Setup --> Validation layers](https://vulkan-tutorial.com/Drawing_a_triangle/Setup/Validation_layers)
