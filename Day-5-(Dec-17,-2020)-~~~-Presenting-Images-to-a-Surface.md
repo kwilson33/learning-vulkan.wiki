@@ -34,6 +34,10 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
     * Swap extent (resolution of images in swap chain)
         * This is the resolution of the images and it's almost always = to the resolution of the window that we're drawing to in pixels. GLFW uses 2 units when measuring sizes, pixels and screen coords. Vulkan works with pixels, so the swap chain extend must be specified in pixels as well. For high DPI displays like Apple Retina's display, the screen coords don't correspond to pixels (the resolution of the window in pixels will be > resolution in screen coords). So, we have to use `glfwGetFramebufferSize` to query the resolution of the window in pixel before matching it against the min and max image extent. **NOTE!** You only have to do this if not using the default width and height. If either the default width or height (`capabilities.currentExtent.width` in `chooseSwapExtent()`) are set to `UINT32_MAX`, then that means to do some special logic to figure out the swap extent like explained above.
 
-
+### 5. There are two ways to handle images that are accessed from multiple queues for a swap chain.
+* For example, in this tutorial there may be one queue family that draws on the images in the swap chain (`graphics queue`) and then submitting them on a separate `presentation queue`.
+* The 2 modes are `VK_SHARING_MODE_EXCLUSIVE` and `VK_SHARING_MODE_CONCURRENT`
+    * `VK_SHARING_MODE_EXCLUSIVE` offers the best performance and requires explicit transfers of ownership of an image.
+    * `VK_SHARING_MODE_CONCURRENT` allows using images across multiple queue families w/o explicit ownership transfers. Not as fast, but easier to use with multiple queue families than `VK_SHARING_MODE_EXCLUSIVE`.
 
 # See ya!
