@@ -18,8 +18,14 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 ### 3. Swap chains are essentially queues of images that are waiting to be presented to the screen.
 * Vulkan doesn't have the concept of a "default framebuffer", so it requires an infrastructure that will contain the buffers that will we will render to before we present them to the screen. This infrastructure in Vulkan is a swap chain.
 * The general purpose of a swap chain is to synchronize the presentation of images with the refresh rate of the screen.
-* **Render images --> swap chains (queue of images) --> present images to screen.**
+* **Render images --> swap chain (queue of images) --> present images to screen.**
 * Must check if physical device (ie. a GPU) is capable of presenting images directly to the screen by checking if the physical device allows the `VK_KHR_SWAPCHAIN_EXTENSION_NAME` extension (macro is defined as `VK_KHR_swapchain`)
+* Furthermore, just checking if a swap chain is available on a physical device is **NOT** enough. You must also check if the swap chain is compatible with the window surface.
+    * Need to check 3 kind of properties for a swap chain
+       * Basic surface capabilities (min/max # of images in swap chain, min/max width & height of images)
+       * Surface formats (pixel format, color space).
+       * Available presentation modes.
+
 
 
 
