@@ -40,4 +40,6 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
     * `VK_SHARING_MODE_EXCLUSIVE` offers the best performance and requires explicit transfers of ownership of an image.
     * `VK_SHARING_MODE_CONCURRENT` allows using images across multiple queue families w/o explicit ownership transfers. Not as fast, but easier to use with multiple queue families than `VK_SHARING_MODE_EXCLUSIVE`.
 
+### 6. If a swap chain becomes un-optimized while the application is still running, need to recreate it from scratch by providing reference to an old one.
+* For example, this can happen if the window is resized and the swap chain doesn't know how to handle it. For this chapter, ignoring this feature, but it is important according to the tutorial.
 # See ya!
