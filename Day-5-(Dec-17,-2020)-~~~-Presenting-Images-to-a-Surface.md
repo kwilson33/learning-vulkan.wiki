@@ -25,7 +25,11 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
        * Basic surface capabilities (min/max # of images in swap chain, min/max width & height of images)
        * Surface formats (pixel format, color space).
        * Available presentation modes.
-
+### 4. Even if a swap chain is adequate, there are varying  levels of adequate-ness for the best possible swap chain.
+* The 3 types of settings to consider are:
+    * Surface format (color depth)
+    * Presentation mode (conditions for "swapping" images to the screen)
+    * Swap extent (resolution of images in swap chain)
 
 
 
