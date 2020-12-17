@@ -1,4 +1,4 @@
-# Progress Today (and major takeaways)
+# Progress Today
 
 I made it through these pages today of the [official Vulkan tutorial](https://vulkan-tutorial.com/Introduction). Done with the **Setup** section of **Drawing a triangle**!
 * [Drawing a triangle --> Setup --> Physical devices and queue families](https://vulkan-tutorial.com/Drawing_a_triangle/Setup/Physical_devices_and_queue_families)
