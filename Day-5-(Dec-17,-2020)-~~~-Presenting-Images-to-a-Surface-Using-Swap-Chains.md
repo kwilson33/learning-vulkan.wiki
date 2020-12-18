@@ -1,8 +1,9 @@
 # Progress Today
 
 I made it through these pages today of the [official Vulkan tutorial](https://vulkan-tutorial.com/Introduction). I started the **Presentation** part of **Drawing a triangle** after a 2 day hiatus.
-* [Drawing a triangle --> Presentation --> Window surface](https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Window_surface)
-* [Drawing a triangle --> Presentation --> Swap chain](https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Swap_chain)
+* [Drawing a triangle --> Presentation --> Window surface](https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Window_surface) _MEDIUM LENGTH_
+* [Drawing a triangle --> Presentation --> Swap chain](https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Swap_chain) _VERY LONG_
+* [Drawing a triangle --> Presentation --> Image views](https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Image_views) _VERY SHORT_
 
 ## Here are some major takeaways
 
