@@ -47,5 +47,6 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 ### 7. To use any `VkImage`, including those in the swap chain, you must create a `VkImageView` object.
 * An image view basically is a view into an image, describing how to access the image and which part of the image to access.
    * For example, if it should be treated as a 2D depth texture w/o any mipmapping levels.
+* Unlike images (`VkImage`) the image views (`VkImageView`) are explicitly created by the programmer and they must be explicitly destroyed.
 
 # See ya!
