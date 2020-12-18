@@ -43,4 +43,9 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 
 ### 6. If a swap chain becomes un-optimized while the application is still running, need to recreate it from scratch by providing reference to an old one.
 * For example, this can happen if the window is resized and the swap chain doesn't know how to handle it. For this chapter, ignoring this feature, but it is important according to the tutorial.
+
+### 7. To use any `VkImage`, including those in the swap chain, you must create a `VkImageView` object.
+* An image view basically is a view into an image, describing how to access the image and which part of the image to access.
+   * For example, if it should be treated as a 2D depth texture w/o any mipmapping levels.
+
 # See ya!
