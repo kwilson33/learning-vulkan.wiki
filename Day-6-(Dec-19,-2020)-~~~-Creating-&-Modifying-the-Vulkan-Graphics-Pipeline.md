@@ -42,4 +42,8 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 ### 6. With use of different `entrypoints`, like `main`, it's possible to combine multiple fragment shaders into one.
 * You specify the `entrypoint` when you are specifying the pipeline stage for a shader through `VkPipelineShaderStageCreateInfo` structures.
 
+### 7. One optimization you can make is using the optional `pSpecializationInfo` field when creating shaders.
+* When specifying the pipelne stage for a shader through `VkPipelineShaderStageCreateInfo` structures, you can use this field to specify values for shader constants.
+* This means you can use a single shader module where its behavior can be configured at pipeline creation, kind of like Verilog parameters.
+* This is more efficient than configuring the shader using variables at render time, because the compiler can do optimizations like removing `if` statements that depend on these values.
 # See ya!
