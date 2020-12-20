@@ -38,7 +38,8 @@ _Image from the Vulkan tutorial_
 
 * These `normalized device coords` are homogeneous coordinates, meaning they map the framebuffer to a [-1,1] by [-1, 1] coord system, like below
 ![Coord system](https://vulkan-tutorial.com/images/normalized_device_coordinates.svg) 
-_Image from the Vulkan tutorial_.
+
+ _Image from the Vulkan tutorial_.
 
 * For example, a `clip coord` in the `VS` may look like `vec4(1.0, 2.0, 3.0, 1.0)` where the first three params are X,Y,Z coords, and the last parameter is the value to divide by to get the `normalized device coord`. You can make this value 1.0 to not change anything.
 
