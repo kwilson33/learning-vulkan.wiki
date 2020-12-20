@@ -20,7 +20,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * This is similar to the `tessellation shader`, except it's more flexible. The performance is not very good, and so it's not used often.
 
 
-### Shader code in Vulkan has to be specified in a bytecode format called `SPIR-V`.
+### 4. Shader code in Vulkan has to be specified in a bytecode format called `SPIR-V`.
 * This is different than human-readable syntax like `GLSL` (_OpenGL shading language_) and `HLSL` (_High Level Shading Language used for DirectX_)
 * `SPIR-V` is designed to be used with both Vulkan and OpenCL. It is used for both `graphics` and `compute` shaders.
 * The benefit is that compilers written by GPU vendors to turn shader code into company specific code are way less complex. 
