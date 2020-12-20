@@ -39,4 +39,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 
 * For example, a `clip coord` in the `VS` may look like `vec4(1.0, 2.0, 3.0, 1.0)` where the first three params are X,Y,Z coords, and the last parameter is the value to divide by to get the `normalized device coord`. You can make this value 1.0 to not change anything.
 
+### 6. With use of different `entrypoints`, like `main`, it's possible to combine multiple fragment shaders into one.
+* You specify the `entrypoint` when you are specifying the pipeline stage for a shader through `VkPipelineShaderStageCreateInfo` structures.
+
 # See ya!
