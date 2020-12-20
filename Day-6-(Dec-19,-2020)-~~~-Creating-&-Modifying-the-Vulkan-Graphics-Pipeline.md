@@ -19,4 +19,8 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * The geometry shader is run on every primitive (like a triangle) and can discard it or output more prims than came in.
 * This is similar to the `tessellation shader`, except it's more flexible. The performance is not very good, and so it's not used often.
 
+
+### Shader code in Vulkan has to be specified in a bytecode format.
+* This is different than human-readable syntax like `GLSL` (_OpenGL shading language_) and `HLSL` (_High Level Shading Language used for DirectX_)
+
 # See ya!
