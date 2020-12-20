@@ -6,6 +6,17 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 
 ## Here are some major takeaways
 
-### 1.
+### 1. The graphics pipeline in Vulkan is almost completely immutable, unlike older APIs like OpenGL and Direct3D,
+* This means that you will have to create multiple pipelines to perform different combinations of states you want to use. For example, one pipeline may include the `Fragment shader` while another won't.
+* This takes time, but because all the steps are known in advance the driver can optimize it much better/faster (`ahead of time compilation` vs `just in time compilation`) 
+
+### 2. The graphics pipeline in Vulkan and `fixed-function` stages vs `programmable` stages,
+![Graphics pipeline](https://vulkan-tutorial.com/images/vulkan_simplified_pipeline.svg) _Image from the Vulkan tutorial_
+* The yellow stages, like the `Fragment shader` are `programmable` which means you can use your own code to do the operations _exactly_ as you want.
+* On the other hand, green stages, like `Rasterization` are `fixed-function` stages meaning you can tweak their operations a little using parameters, but the way they work is predefined by the Vulkan API.
+
+### 3. The `geometry shader` (a `programmable` stage) is not used much in today's applications.
+* The geometry shader is run on every primitive (like a triangle) and can discard it or output more prims than came in.
+* This is similar to the `tessellation shader`, except it's more flexible. The performance is not very good, and so it's not used often.
 
 # See ya!
