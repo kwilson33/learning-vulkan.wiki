@@ -12,7 +12,8 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * This takes time, but because all the steps are known in advance the driver can optimize it much better/faster (`ahead of time compilation` vs `just in time compilation`) 
 
 ### 2. The graphics pipeline in Vulkan and `fixed-function` stages vs `programmable` stages,
-![Graphics pipeline](https://vulkan-tutorial.com/images/vulkan_simplified_pipeline.svg) _Image from the Vulkan tutorial_
+![Graphics pipeline](https://vulkan-tutorial.com/images/vulkan_simplified_pipeline.svg) 
+_Image from the Vulkan tutorial_
 * The yellow stages, like the `Fragment shader` are `programmable` which means you can use your own code to do the operations _exactly_ as you want.
 * On the other hand, green stages, like `Rasterization` are `fixed-function` stages meaning you can tweak their operations a little using parameters, but the way they work is predefined by the Vulkan API.
 
@@ -36,7 +37,8 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * A `clip coord` is a 4D vector that is then turned into a `normalized device coordinate` by dividing the whole vector by its last component. 
 
 * These `normalized device coords` are homogeneous coordinates, meaning they map the framebuffer to a [-1,1] by [-1, 1] coord system, like below
-![Coord system](https://vulkan-tutorial.com/images/normalized_device_coordinates.svg) _Image from the Vulkan tutorial_.
+![Coord system](https://vulkan-tutorial.com/images/normalized_device_coordinates.svg) 
+_Image from the Vulkan tutorial_.
 
 * For example, a `clip coord` in the `VS` may look like `vec4(1.0, 2.0, 3.0, 1.0)` where the first three params are X,Y,Z coords, and the last parameter is the value to divide by to get the `normalized device coord`. You can make this value 1.0 to not change anything.
 
