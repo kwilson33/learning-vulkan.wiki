@@ -27,5 +27,12 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * Also, with a more straighforward format, Vulkan uses `SPIR-V` in hopes that shader code is more shareable and not rejected based on different companies.
 * `SPIR-V` does NOT need to be written by hand. Khronos (the company that makes Vulkan) has their own vendor-independent compiler than compiles `GLSL` into `SPIR-V`. The compiler verifies that the `GLSL` code is compliant with the `SPIR-V` standards. There are other compilers that do this, for example `glslc.exe` made by Google. The benefit of using Google's compiler is that it uses the same parameter format as well-known compilers like GCC and Clang, and has some extra functionality like _includes_. Both these compilers are included in the Vulkan SDK.
 
+### 5. How the `vertex shader` (`VS`) takes in position and normalizes it.
+* The `VS` processes each incoming vertex. It takes in attributes like world pos, color, normal, and texture coords.
+* The output of the `VS` is the final pos in `clip coords` and the attributes that need to be passed onto the `fragment shader`.
+* A `clip coord` is a 4D vector that is then turned into a `normalized device coordinate` by dividing the whole vector by its last component. 
+* These `normalized device coords` are homogeneous coordinates, meaning they map the framebuffer to a [-1,1] by [-1, 1] coord system, like below 
+![Coord system](https://vulkan-tutorial.com/images/normalized_device_coordinates.svg) _Image from the Vulkan tutorial_.
+* For example, a `clip coord` in the `VS` may look like `vec4(1.0, 2.0, 3.0, 1.0)` where the first three params are X,Y,Z coords, and the last parameter is the value to divide by to get the `normalized device coord`. You can make this value 1.0 to not change anything.
 
 # See ya!
