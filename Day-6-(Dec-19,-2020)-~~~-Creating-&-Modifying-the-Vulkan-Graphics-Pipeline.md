@@ -25,6 +25,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * `SPIR-V` is designed to be used with both Vulkan and OpenCL. It is used for both `graphics` and `compute` shaders.
 * The benefit is that compilers written by GPU vendors to turn shader code into company specific code are way less complex. 
 * Also, with a more straighforward format, Vulkan uses `SPIR-V` in hopes that shader code is more shareable and not rejected based on different companies.
+* `SPIR-V` does NOT need to be written by hand. Khronos (the company that makes Vulkan) has their own vendor-independent compiler than compiles `GLSL` into `SPIR-V`. The compiler verifies that the `GLSL` code is compliant with the `SPIR-V` standards. There are other compilers that do this, for example `glslc.exe` made by Google. The benefit of using Google's compiler is that it uses the same parameter format as well-known compilers like GCC and Clang, and has some extra functionality like _includes_. Both these compilers are included in the Vulkan SDK.
 
 
 # See ya!
