@@ -3,4 +3,4 @@
 ##  [12/13/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-3-(Dec-13,-2020)-~~~-Layers-Upon-Layers-of-Validation-Layers)
 ##  [12/14/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-4-(Dec-14,-2020)-~~~-Interfacing-with-Vulkan-Through-Physical-&-Logical-Devices)
 ##  [12/17/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-5-(Dec-17,-2020)-~~~-Presenting-Images-to-a-Surface-Using-Swap-Chains)
-##  [12/19/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-6-(Dec-19,-2020)-~~~-Creating-&-Modifying-the-Vulkan-Graphics-Pipeline)
+##  [12/19/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-6-(Dec-19,-2020)-~~~-Creating-Shaders-for-the-Vulkan-Graphics-Pipeline)
