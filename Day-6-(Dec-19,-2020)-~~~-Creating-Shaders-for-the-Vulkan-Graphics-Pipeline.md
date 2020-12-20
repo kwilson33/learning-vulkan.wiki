@@ -46,4 +46,6 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * When specifying the pipelne stage for a shader through `VkPipelineShaderStageCreateInfo` structures, you can use this field to specify values for shader constants.
 * This means you can use a single shader module where its behavior can be configured at pipeline creation, kind of like Verilog parameters.
 * This is more efficient than configuring the shader using variables at render time, because the compiler can do optimizations like removing `if` statements that depend on these values.
+
 # See ya!
+Now that the tutorial is getting into the graphics pipeline things are starting to make more sense. Today was probably the most fun I had with the tutorial, because it was stuff I had a little experience with from my intro to Computer Graphics class. I wrote a little GLSL in that class for shaders and today I learned how to do that (again) and in-depth what everything did (more so than my class). I also learned how to compile the shader code (`GLSL`) into shader bytecode (`SPIR-V`). I feel like I'm really learning a lot by going through each step painstakingly slow and it feels really good to make progress. Until tomorrow!
