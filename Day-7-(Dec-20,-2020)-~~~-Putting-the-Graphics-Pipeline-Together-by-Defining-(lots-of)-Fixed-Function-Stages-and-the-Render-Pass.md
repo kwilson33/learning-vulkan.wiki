@@ -72,7 +72,17 @@ finalColor.a = newAlpha.a;
 * For this step of the tutorial, not using any of these values.
 
 ### 8. The `render pass` is very important and tells Vulkan about the framebuffer attachments referenced by the pipeline stages and how they're used.
-* 
+* The `render pass` basically tells Vulkan how many framebuffers there are, what they are, and how to handle the data they store.
+* A render pass can consist of one or more `subapasses`. Each `subpass` depends on the contents of framebuffers in previous passes. For example, there can be multiple `subpasses` to apply post processing effects one after another. You can group multiple `subpasses` together and Vulkan will reorder the operations to conserve memory bandwidth for maybe better performance.
+* Each `subpass` references one or more attachments. For this part of the tutorial I created one `one framebuffer attachment`, which I called a `color attachment` that describes:
+   * What to do with the data in the attachment before and after rendering (ie. clearing or preserving the image on the screen)
+   * The format of the images stored in the framebuffer attachment.
+   * How many samples (for multisampling).
+   * What to do with stencil data before and after rendering.
+   * The initial layout of the image before a render pass begins. For example, `VK_IMAGE_LAYOUT_UNDEFINED` specifies we don't care what previous layout the image was in.
+   * The final layout we want the image to transition to after the render pass. Setting this to `VK_IMAGE_LAYOUT_PRESENT_SRC_KHR` basically means we want the image to be ready for presentation in the swap chain. (**Framebuffer --> render pass --> swap chain --> graphics pipeline --> screen**)
+
+
 
 ### 9. What `pipeline derivatives` are and why they might help performance.
 *
