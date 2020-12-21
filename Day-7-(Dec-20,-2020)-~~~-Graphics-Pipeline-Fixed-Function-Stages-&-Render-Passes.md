@@ -23,6 +23,8 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
    * Color blending
    * Dynamic states (not filled in, disabled for now)
    * Pipeline layout
+   * Render pass (created before any of the stuff above, but done later in tutorial)
+
 
 ### 2. You can specify how you'd like your vertex input data to be assembled.
 * This is done through the `topology` member of the `VkPipelineInputAssemblyStateCreateInfo` struct. Some of the options are:
@@ -64,6 +66,12 @@ finalColor.a = newAlpha.a;
        * Line width
        * Blend constants
 * To get this working you have to fill in a struct. Ignored for now. This will make those states configuration values ignored, and you are required to specify the data at drawing time (instead of beforehand like I did for this tutorial).
+
+### 7. The `pipeline layout` is used to hold uniform and push values.
+* These values are referenced by the shader and can be updated at draw time.
+* For this step of the tutorial, not using any of these values.
+
+### 8. The `render pass` is very important and tells Vulkan about the framebuffer attachments referenced by the pipeline stages and how they're used.
 
 # See ya!
 I'm so happy with the progress I'm making! I've heard and learned a little about some of the concepts covered in this tutorial (like multisampling, color blending/alpha blending, rasterization), but actually taking care of each of these little concepts slowly is really helping me understand how the graphics pipeline works. Throughout this tutorial, I've been printing out each of the important steps to the console (some printouts were specified in the tutorial, but most I did myself) to keep track of _everything_ done up to this point. I've pasted that console output below and WOW you can really see how much must be done to do a simple drawing to screen in Vulkan. Without keeping track of this it'd be really easy to forget how each step leads into the other. I haven't even gotten a triangle to show up to the window yet and there's even more to do before that. But I'm getting really close!
