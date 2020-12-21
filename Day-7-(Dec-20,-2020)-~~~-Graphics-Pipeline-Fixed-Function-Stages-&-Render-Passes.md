@@ -66,7 +66,90 @@ finalColor.a = newAlpha.a;
 * To get this working you have to fill in a struct. Ignored for now. This will make those states configuration values ignored, and you are required to specify the data at drawing time (instead of beforehand like I did for this tutorial).
 
 # See ya!
+I'm so happy with the progress I'm making! I've heard and learned a little about some of the concepts covered in this tutorial (like multisampling, color blending/alpha blending, rasterization), but actually taking care of each of these little concepts slowly is really helping me understand how the graphics pipeline works. Throughout this tutorial, I've been printing out each of the important steps to the console (some printouts were specified in the tutorial, but most I did myself) to keep track of _everything_ done up to this point. I've pasted that console output below and WOW you can really see how much must be done to do a simple drawing to screen in Vulkan. Without keeping track of this it'd be really easy to forget how each step leads into the other. I haven't even gotten a triangle to show up to the window yet and there's even more to do before that. But I'm getting really close!
+```text
+Available validation layers:
+~~~~~~~~~~~~~~~~~~~~~~~~
+        VK_LAYER_AMD_switchable_graphics
+        GalaxyOverlayVkLayer
+        GalaxyOverlayVkLayer_VERBOSE
+        GalaxyOverlayVkLayer_DEBUG
+        VK_LAYER_OBS_HOOK
+        VK_LAYER_RENDERDOC_Capture
+        VK_LAYER_VALVE_steam_overlay
+        VK_LAYER_VALVE_steam_fossilize
+        VK_LAYER_LUNARG_api_dump
+        VK_LAYER_LUNARG_device_simulation
+        VK_LAYER_LUNARG_gfxreconstruct
+        VK_LAYER_KHRONOS_validation
+        VK_LAYER_LUNARG_monitor
+        VK_LAYER_LUNARG_screenshot
+VK_LAYER_KHRONOS_validation found!
+Validation layer requirements fulfilled!
 
-```sh
+Available Vulkan extensions:
+~~~~~~~~~~~~~~~~~~~~~~~~
+        VK_KHR_device_group_creation
+        VK_KHR_external_fence_capabilities
+        VK_KHR_external_memory_capabilities
+        VK_KHR_external_semaphore_capabilities
+        VK_KHR_get_physical_device_properties2
+        VK_KHR_get_surface_capabilities2
+        VK_KHR_surface
+        VK_KHR_win32_surface
+        VK_EXT_debug_report
+        VK_EXT_debug_utils
+        VK_EXT_swapchain_colorspace
+
+Required GLFW extensions:
+~~~~~~~~~~~~~~~~~~~~~~~~
+        VK_KHR_surface
+        VK_KHR_win32_surface
+VK_KHR_surface extension found!
+VK_KHR_win32_surface extension found!
+
+Extension requirements fulfilled!
+
+{########## Vulkan instance created. ##########}
+
+{########## Debug messenger setup. ##########}
+
+{########## VkSurfaceKHR object created. ##########}
+
+Physical device set to: AMD Radeon R9 200 / HD 7900 Series
+Physical device extension requirements met!
+
+{########## Physical device picked. ##########}
+
+{########## Logical device created. ##########}
+
+Surface Format: 50, Color Space: 0
+Presentation Mode: 2
+Swap Extent Width: 800, Swap Extent Height: 600
+
+Number of swap chain images: 2
+
+{########## Swap chain created. ##########}
+
+{########## Image views created. ##########}
+
+shaders/vert.spv size is 1540 bytes.
+
+shaders/frag.spv size is 608 bytes.
+
+Vertex shader module created.
+Fragment shader module created.
+Vertex input format specified.
+Input assembly specified.
+Viewport and scissor rectangle specified.
+Rasterizer specified.
+Multisampling specified (disabled for now).
+Depth & stencil tests specified (disabled for now).
+Color blend attachment state specified.
+Color blend global settings specified.
+Dynamic states specified (disabled for now).
+Pipeline layout created.
+
+{########## Graphics pipeline created. ##########}
 
 ```
