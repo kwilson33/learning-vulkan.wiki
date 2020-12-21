@@ -45,5 +45,7 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 * Basically, multisampling uses multiple points for a pixel (4x is good) to best see what areas the polygon covers. This helps reduce aliasing on edges of polygons, where just using one sampling point may not give a good representation of how much the polygon covers. 
 * Multisampling is more efficient than rendering to a higher resolution and downscaling. 
    * This is because, even if 4 sampling points for a single pixel are covered, the `FS` is still only run once for that pixel by interpolating the covered points at the pixel center. With rendering to a higher resolution you might be rendering more than you need to, just to get rid of some aliasing.
+![Multisampling](https://vulkan-tutorial.com/images/antialiasing.png)  
+_Image from the Vulkan tutorial_
 
 # See ya!
