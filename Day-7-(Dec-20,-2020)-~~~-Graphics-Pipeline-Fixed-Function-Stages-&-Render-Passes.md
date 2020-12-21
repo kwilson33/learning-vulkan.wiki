@@ -48,4 +48,25 @@ I made it through these pages today of the [official Vulkan tutorial](https://vu
 ![Multisampling](https://vulkan-tutorial.com/images/antialiasing.png)  
 _Image from the Vulkan tutorial_
 
+### 5. Color blending is very customizable.
+* There are two ways to do color blending, either just mixing old and new, or by using a bitwise operation to combine the old and new colors.
+   * In this tutorial, I'm using the first method.
+* The most common way to use color blending is to implement alpha blending, where the new color is blended with the old based on its opacity (alpha value). The final color is computed like below:
+```C
+finalColor.rgb = newAlpha * newColor + (1 - newAlpha) * oldColor;
+finalColor.a = newAlpha.a;
+```
+
+### 6. You actually don't have to recreate the _entire_ pipeline to make some changes (through `dynamic states`).
+* Some of the states can be changed without recreating the pipeline through specifying `dynamic states`.
+    * Examples of states that can be changed like this are
+       * The viewport
+       * Line width
+       * Blend constants
+* To get this working you have to fill in a struct. Ignored for now. This will make those states configuration values ignored, and you are required to specify the data at drawing time (instead of beforehand like I did for this tutorial).
+
 # See ya!
+
+```sh
+
+```
