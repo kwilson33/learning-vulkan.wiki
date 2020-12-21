@@ -80,7 +80,7 @@ finalColor.a = newAlpha.a;
    * How many samples (for multisampling).
    * What to do with stencil data before and after rendering.
    * The initial layout of the image before a render pass begins. For example, `VK_IMAGE_LAYOUT_UNDEFINED` specifies we don't care what previous layout the image was in.
-   * The final layout we want the image to transition to after the render pass. Setting this to `VK_IMAGE_LAYOUT_PRESENT_SRC_KHR` basically means we want the image to be ready for presentation in the swap chain. (**Framebuffer --> render pass --> swap chain --> graphics pipeline --> screen**)
+   * The final layout we want the image to transition to after the render pass. Setting this to `VK_IMAGE_LAYOUT_PRESENT_SRC_KHR` basically means we want the image to be ready for presentation in the swap chain. (**render image --> swap chain**)
 
 
 
