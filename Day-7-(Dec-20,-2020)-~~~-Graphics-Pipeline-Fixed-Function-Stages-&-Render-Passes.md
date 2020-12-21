@@ -79,6 +79,8 @@ finalColor.a = newAlpha.a;
 
 # See ya!
 I'm so happy with the progress I'm making! I've heard and learned a little about some of the concepts covered in this tutorial (like multisampling, color blending/alpha blending, rasterization), but actually taking care of each of these little concepts slowly is really helping me understand how the graphics pipeline works. Throughout this tutorial, I've been printing out each of the important steps to the console (some printouts were specified in the tutorial, but most I did myself) to keep track of _everything_ done up to this point. I've pasted that console output below and WOW you can really see how much must be done to do a simple drawing to screen in Vulkan. Without keeping track of this it'd be really easy to forget how each step leads into the other. I haven't even gotten a triangle to show up to the window yet and there's even more to do before that. But I'm getting really close!
+
+
 ```text
 Available validation layers:
 ~~~~~~~~~~~~~~~~~~~~~~~~
@@ -145,6 +147,8 @@ Number of swap chain images: 2
 
 {########## Image views created. ##########}
 
+{########## Render pass created. ##########}
+
 shaders/vert.spv size is 1540 bytes.
 
 shaders/frag.spv size is 608 bytes.
@@ -163,5 +167,4 @@ Dynamic states specified (disabled for now).
 Pipeline layout created.
 
 {########## Graphics pipeline created. ##########}
-
 ```
