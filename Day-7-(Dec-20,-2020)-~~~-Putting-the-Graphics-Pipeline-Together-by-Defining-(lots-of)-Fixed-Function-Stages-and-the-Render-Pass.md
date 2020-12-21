@@ -84,8 +84,14 @@ finalColor.a = newAlpha.a;
 
 
 
-### 9. What `pipeline derivatives` are and why they might help performance.
-*
+### 9. What `pipeline derivatives` are and why they might help performance. Also pipeline caches.
+* The idea of them is that it's less expensive to set up pipelines when they have a lot of functionality in common with an existing pipeline. Not using for this part of the tutorial.
+* When creating a graphics pipeline like below, you can specify a pipeline cache as the second parameter. A pipeline cache can be used to store and reuse relevant data across multiple calls to `vkCreateGraphicsPipelines` and even across program executions if the cache is store in a file. This speeds up creation a LOT. Not using for this part of the tutorial.
+```C
+vkCreateGraphicsPipelines(device, VK_NULL_HANDLE, 1, &pipelineInfo, nullptr, &graphicsPipeline)
+```
+
+
 
 # See ya!
 I'm so happy with the progress I'm making! I've heard and learned a little about some of the concepts covered in this tutorial (like multisampling, color blending/alpha blending, rasterization), but actually taking care of each of these little concepts slowly is really helping me understand how the graphics pipeline works. Throughout this tutorial, I've been printing out each of the important steps to the console (some printouts were specified in the tutorial, but most I did myself) to keep track of _everything_ done up to this point. I've pasted that console output below and WOW you can really see how much must be done to do a simple drawing to screen in Vulkan. Without keeping track of this it'd be really easy to forget how each step leads into the other. I haven't even gotten a triangle to show up to the window yet and there's even more to do before that. But I'm getting really close!
