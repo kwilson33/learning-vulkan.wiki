@@ -4,7 +4,7 @@
 
 ## Here are some major takeaways
 
-### 1. A framebuffer object ( `VkFramebuffer`) references all of the `VkImageView` objects that represent the attachments specified during render pass creation.
+### 1. A framebuffer object ( `VkFramebuffer`) references all of the `VkImageView` objects that represent the attachments specified during render pass creation. Essentially, `framebuffers` provide the attachments that a render pass needs while rendering.
 * For this part of the tutorial, the only attachment is the color attachment.
 * But, the image that we have to use for the attachment depends on which image the swap chain returns when we get one for presentation.
 * This means, we have to create a framebuffer for **all of the images in the swap chain** and use the one that matches up with the retrieved image at drawing time.
