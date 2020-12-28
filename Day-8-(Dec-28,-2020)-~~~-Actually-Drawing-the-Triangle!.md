@@ -8,6 +8,8 @@
 * For this part of the tutorial, the only attachment is the color attachment.
 * But, the image that we have to use for the attachment depends on which image the swap chain returns when we get one for presentation.
 * This means, we have to create a framebuffer for **all of the images in the swap chain** and use the one that matches up with the retrieved image at drawing time.
+* So basically, the VkImageView represents attachments, like the color attachment, and a framebuffer object references a VkImageView object.
+  * _VkFramebufferobject --> VkImageView object  --> attachments (specified during render pass)_
 
 
 # See ya!
