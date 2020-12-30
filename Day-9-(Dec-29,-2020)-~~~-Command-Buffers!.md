@@ -38,4 +38,8 @@ vkCmdDraw(commandBuffers[i], 3, 1, 0, 0);
      * The first instance offset.
 * It took awhile to get to that point! But all the important information is stored before, so the draw command is pretty simple itself.
 
+
+### 7. Finally, you end the render pass instance and the command buffer (this is going on inside of a loop over all of the command buffers). 
+* Now, each command buffer has the correct commands and each render pass instance knows which command buffer it's in charge of.
+
 # See ya!
