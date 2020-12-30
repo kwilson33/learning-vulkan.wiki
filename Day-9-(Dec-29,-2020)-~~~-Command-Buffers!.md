@@ -16,6 +16,11 @@
 ### 4. To start 'recording' a `command buffer` you use a small `VkCommandBufferBeginInfo` struct.
 * You fill in a little information about the usage of this command buffer.
 
-### 5. Then, you need to start the `render pass` to actually start drawing! This will help fill in the `command buffers` with, well, commands!
+### 5. Then, you need to start a `render pass` to actually start drawing! This will help fill in the `command buffers` with, well, commands!
+* We defined the main `render pass` earlier, but there are still some things each `render pass instance` needs to know before it can start like:
+   * The render area (where shader loads and stores will happen)
+   * The framebuffer it will use (we created framebuffers for each swap chain image)
+   * What value to use when clearing the screen.
+
 
 # See ya!
