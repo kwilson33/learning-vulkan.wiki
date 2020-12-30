@@ -44,7 +44,9 @@ vkCmdDraw(commandBuffers[i], 3, 1, 0, 0);
 
 # See ya!
 So, the fact that I had to fill in more render pass info in this part of the tutorial confused me, but I did some more looking up to clear this up. This quote from the API spec helped
+
+```txt
+A render pass represents a collection of attachments, subpasses, and dependencies between the subpasses, and describes how the attachments are used over the course of  the subpass. The use of a render pass in a command buffer is a render pass instance.
 ```
-A render pass represents a collection of attachments, subpasses, and dependencies between the subpasses, and describes how the attachments are used over the course of the subpass. The use of a render pass in a command buffer is a render pass instance.
-```
+
 It's that last sentence that helped me understand you need to instantiate the render pass multiple times for each command buffer. You do most of the setting up of the render pass before this step, like defining a class, and then when you're doing command buffer stuff, you instantiate the render pass and fill in a little more information.
