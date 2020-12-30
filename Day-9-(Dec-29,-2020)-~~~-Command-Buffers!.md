@@ -26,7 +26,7 @@
 ```C++
 vkCmdBindPipeline(commandBuffers[i], VK_PIPELINE_BIND_POINT_GRAPHICS, graphicsPipeline);
 ```
-* Then, you finally tell the command buffer which draw command to do
+* Then, you finally tell the command buffer which draw command to do.
 ```C++
 vkCmdDraw(commandBuffers[i], 3, 1, 0, 0);
 ```
