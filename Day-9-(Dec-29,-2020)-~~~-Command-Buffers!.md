@@ -22,5 +22,20 @@
    * The framebuffer it will use (we created framebuffers for each swap chain image)
    * What value to use when clearing the screen.
 
+### 6. Once the `render pass` is started, you bind the graphics pipeline to each command buffer
+```C++
+vkCmdBindPipeline(commandBuffers[i], VK_PIPELINE_BIND_POINT_GRAPHICS, graphicsPipeline);
+```
+* Then, you finally tell the command buffer which draw command to do
+```C++
+vkCmdDraw(commandBuffers[i], 3, 1, 0, 0);
+```
+   * The params are 
+     * The command buffer
+     * The vertex count
+     * The instance count (use 1 if not doing instanced rendering)
+     * The first vertex offset for the vertex buffer.
+     * The first instance offset.
+* It took awhile to get to that point! But all the important information is stored before, so the draw command is pretty simple itself.
 
 # See ya!
