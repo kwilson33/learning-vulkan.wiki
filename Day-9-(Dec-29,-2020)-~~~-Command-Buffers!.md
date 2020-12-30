@@ -10,4 +10,7 @@
 
 ### 2. Command buffers themselves are stored in a `command pool`.
 
+### 3. You need to record a `command buffer` for every image in the `swap chain`.
+* This is because, one of the drawing commands (what will be stored in the `command buffer` in this part of tutorial) involves binding the right `VkFramebuffer`. And, each `VkFramebuffer` references an image in the `swap chain`.
+
 # See ya!
