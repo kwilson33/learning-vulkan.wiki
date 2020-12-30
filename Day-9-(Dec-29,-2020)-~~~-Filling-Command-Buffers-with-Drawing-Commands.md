@@ -50,3 +50,5 @@ A render pass represents a collection of attachments, subpasses, and dependencie
 ```
 
 It's that last sentence that helped me understand you need to instantiate the render pass multiple times for each command buffer. You do most of the setting up of the render pass before this step, like defining a class, and then when you're doing command buffer stuff, you instantiate the render pass and fill in a little more information.
+
+Also, [this post on reddit](https://www.reddit.com/r/vulkan/comments/4cj2cc/trying_to_understand_vulkans_render_passes/) and the answers also helped me understand why the render pass instance is started (`vkCmdBeginRenderPass`) inside of a command buffer (`vkBeginCommandBuffer`).
