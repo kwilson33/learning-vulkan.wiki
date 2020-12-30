@@ -5,5 +5,5 @@
 ##  [12/17/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-5-(Dec-17,-2020)-~~~-Presenting-Images-to-a-Surface-Using-Swap-Chains)
 ##  [12/19/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-6-(Dec-19,-2020)-~~~-Creating-Shaders-for-the-Vulkan-Graphics-Pipeline)
 ## [12/20/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-7-(Dec-20,-2020)-~~~-Putting-the-Graphics-Pipeline-Together-by-Defining-(lots-of)-Fixed-Function-Stages-and-the-Render-Pass)
-## [12/28/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-8-(Dec-28,-2020)-~~~-Framebuffers-and-Command-Buffers!)
+## [12/28/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-8-(Dec-28,-2020)-~~~-Framebuffers!)
 ## [12/29/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-9-(Dec-29,-2020)-~~~-Command-Buffers!)
