@@ -13,4 +13,9 @@
 ### 3. You need to record a `command buffer` for every image in the `swap chain`.
 * This is because, one of the drawing commands (what will be stored in the `command buffer` in this part of tutorial) involves binding the right `VkFramebuffer`. And, each `VkFramebuffer` references an image in the `swap chain`.
 
+### 4. To start 'recording' a `command buffer` you use a small `VkCommandBufferBeginInfo` struct.
+* You fill in a little information about the usage of this command buffer.
+
+### 5. Then, you need to start the `render pass` to actually start drawing! This will help fill in the `command buffers` with, well, commands!
+
 # See ya!
