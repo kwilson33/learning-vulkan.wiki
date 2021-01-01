@@ -12,12 +12,12 @@
 
 [Day 6 (Dec 19, 2020) ~~~ Creating Shaders for the Vulkan Graphics Pipeline](https://github.com/kwilson33/learning-vulkan/wiki/Day-6-(Dec-19,-2020)-~~~-Creating-Shaders-for-the-Vulkan-Graphics-Pipeline) 
  
-[12/20/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-7-(Dec-20,-2020)-~~~-Putting-the-Graphics-Pipeline-Together-by-Defining-(lots-of)-Fixed-Function-Stages-and-the-Render-Pass)
+[Day 7 (Dec 20, 2020) ~~~ Putting the Graphics Pipeline Together by Defining (lots of) Fixed Function Stages and the Render Pass](https://github.com/kwilson33/learning-vulkan/wiki/Day-7-(Dec-20,-2020)-~~~-Putting-the-Graphics-Pipeline-Together-by-Defining-(lots-of)-Fixed-Function-Stages-and-the-Render-Pass)
 
-[12/28/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-8-(Dec-28,-2020)-~~~-Framebuffers!) 
+[Day 8 (Dec 28, 2020) ~~~ Framebuffers!](https://github.com/kwilson33/learning-vulkan/wiki/Day-8-(Dec-28,-2020)-~~~-Framebuffers!) 
 
-[12/29/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-9-(Dec-29,-2020)-~~~-Filling-Command-Buffers-with-Drawing-Commands) 
+[Day 9 (Dec 29, 2020) ~~~ Filling Command Buffers with Drawing Commands](https://github.com/kwilson33/learning-vulkan/wiki/Day-9-(Dec-29,-2020)-~~~-Filling-Command-Buffers-with-Drawing-Commands) 
 
-[12/30/2020 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-10-(Dec-30,-2020)-~~~-Getting-Close-to-Drawing-a-Triangle!) 
+[Day 10 (Dec 30, 2020) ~~~ Getting Close to Drawing a Triangle!](https://github.com/kwilson33/learning-vulkan/wiki/Day-10-(Dec-30,-2020)-~~~-Getting-Close-to-Drawing-a-Triangle!) 
 
-[1/1/2021 Progress](https://github.com/kwilson33/learning-vulkan/wiki/Day-11-(January-1,-2021)-~~~-Finally-Drawing-a-Triangle!) 
+[Day 11 (January 1, 2021) ~~~ Finally Drawing a Triangle!](https://github.com/kwilson33/learning-vulkan/wiki/Day-11-(January-1,-2021)-~~~-Finally-Drawing-a-Triangle!) 
