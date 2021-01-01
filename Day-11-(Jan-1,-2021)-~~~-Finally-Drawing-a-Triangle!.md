@@ -33,6 +33,12 @@ vkGetDeviceQueue(device, indices.presentationFamily.value(), 0, &presentationQue
     * Might be using the frame A objects while frame A is still in-flight.
 
 
+### 5. There is a lot of synchronization needed to make sure the CPU sends the correct amount of work to the GPU, and also so the GPU doesn't start writing to a `swap chain image` already in-use.
+* To take care of the CPU-GPU sync, use `fences` like explained above.
+* Also, to make sure the same swap chain image isn't being rendered to multiple times at the same time, use `fences`.
+* `Fences` are a little easier to comprehend to me, because you can actually see exactly where in the code it is, whereas for `semaphores` where the barrier is is a little more abstract.
+
+
 # See ya!
 
 
