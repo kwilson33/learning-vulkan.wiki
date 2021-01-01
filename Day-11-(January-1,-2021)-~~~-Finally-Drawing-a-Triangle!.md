@@ -23,6 +23,8 @@ vkGetDeviceQueue(device, indices.presentationFamily.value(), 0, &presentationQue
 ```
 
 ### 3. The stages that the current frame have progressed through are idle and could be used for the next frame (like pipelining instructions in a CPU). You can extend your allow multiple `frames in-flight`.
+* The app is submitting work very fast to `drawFrame()` but doesn't check if any of it finishes.
+     * If the CPU is submitting work faster than the GPU can keep up with, then the queue will fill up with work. We can fix this by allowing the GPU to process multiple frames at once.
 * To do this, you have to define how many frames can be processed in parallel and give a set of semaphores to each frame.
 * And, when you're drawing a frame using `drawFrame()` you have to make sure you advance to the next frame, because the way it was first written was to do one frame (with a set of semaphores) at a time, but you have to keep track of which frame is being drawn in `drawFrame()` so the frame uses the right semaphores.
 
