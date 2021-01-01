@@ -1,6 +1,8 @@
-# Progress Today
-
 **Happy New Year!!** Unfortunately I've been sidetracked recently, but I'm glad that today I was finally able to fit some time in to continue learning Vulkan. What better way to start the New Year than finishing the first major leg of my Vulkan learning journey.
+
+![happy new year!](https://i.pinimg.com/originals/ef/09/9b/ef099b77412aac9ee8d07dd9b10f64ea.png)  
+
+# Progress Today
 
 Finished:
 * [Drawing a triangle --> Drawing --> Rendering and presentation](https://vulkan-tutorial.com/Drawing_a_triangle/Drawing/Rendering_and_presentation)
@@ -40,6 +42,7 @@ vkGetDeviceQueue(device, indices.presentationFamily.value(), 0, &presentationQue
 
 
 # See ya!
+Woooooo! Finally got a triangle to pop-up on my screen. There is still SO much to do, for example right now the vertices to draw are hard-coded and there's no vertex buffer right now. But, still even getting a simple triangle to show up took A LOT of work. According to the tutorial, up to this point was ~900 lines of code, but I wrote around ~1400 lines because of all my comments in the code. Keeping track of my work like this has been unbelievably helpful in keeping me motivated to keep going and to help my remember. So many concepts to understand just to do a simple program, but it paid off. I'm glad I kept track of my work, because there is just so much that it's very easy to forget. For example, doing validation layers took so long, and I've already started to forget how to do them. And getting command queues to work also took awhile. But, I don't need to understand everything in depth, just as long as I keep my notes and understand the basics. If I hadn't kept my progress logged somehow I doubt I would have made it past day 2. I'm excited for what the rest of the tutorial teaches :)! 
 
 
 ```text
