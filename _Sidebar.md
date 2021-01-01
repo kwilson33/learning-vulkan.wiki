@@ -20,4 +20,4 @@
 
 [Day 10 (Dec 30, 2020) ~~~ Getting Close to Drawing a Triangle!](https://github.com/kwilson33/learning-vulkan/wiki/Day-10-(Dec-30,-2020)-~~~-Getting-Close-to-Drawing-a-Triangle!) 
 
-[Day 11 (Jan 1, 2021) ~~~ Finally Drawing a Triangle!](https://github.com/kwilson33/learning-vulkan/wiki/Day-11-(Jan-1,-2021)-~~~-Finally-Drawing-a-Triangle!) 
+[Day 11 (Jan 1, 2021) ~~~ Finally Drawing a Triangle!](Day 11 (Jan 1, 2021) ~~~ Finally Drawing a Triangle (with lots of synchronization necessary)!) 
