@@ -12,6 +12,15 @@ Finished:
     * `Render pass` --> `subpasses` --> `subpass dependencies`
 * The reason we have to specify a `subpass dependency` is because one of the two built-in transitions for the `render pass` assumes the picture is ready at the beginning of the pipeline, when it really isn't. Using a `subpass dependency` we can tell the `render pass` to wait until the image is ready.
 
+### 2. I was running into an issue because I didn't retrieve the queue handle correctly for the presentation queue. 
+* In `createLogicalDevice()` I was doing this:
+```C
+vkGetDeviceQueue(device, indices.presentationFamily.value(), 0, &graphicsQueue);
+```
+instead of this:
+```C
+vkGetDeviceQueue(device, indices.presentationFamily.value(), 0, &presentationQueue);
+```
 
 
 # See ya!
