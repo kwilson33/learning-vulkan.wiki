@@ -1,4 +1,4 @@
-## Official Vulkan Tutorial Progress
+## Official Vulkan Tutorial
 
 [Day 1 (Dec 11, 2020) ~~~ Getting Started!](https://github.com/kwilson33/learning-vulkan/wiki/Day-1-(Dec-11,-2020)-~~~--Getting--Started!) 
 
