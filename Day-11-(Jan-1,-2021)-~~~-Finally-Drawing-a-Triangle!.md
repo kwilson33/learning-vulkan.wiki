@@ -36,6 +36,94 @@ vkGetDeviceQueue(device, indices.presentationFamily.value(), 0, &presentationQue
 # See ya!
 
 
-```txt
-Available validation layers:                                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~                                                                                                        VK_LAYER_VALVE_steam_overlay                                                                                            VK_LAYER_VALVE_steam_fossilize                                                                                          VK_LAYER_LUNARG_api_dump                                                                                                VK_LAYER_LUNARG_device_simulation                                                                                       VK_LAYER_LUNARG_gfxreconstruct                                                                                          VK_LAYER_KHRONOS_validation                                                                                             VK_LAYER_LUNARG_monitor                                                                                                 VK_LAYER_LUNARG_screenshot                                                                                              VK_LAYER_LUNARG_standard_validation                                                                             VK_LAYER_KHRONOS_validation found!                                                                                      Validation layer requirements fulfilled!                                                                                                                                                                                                        Available Vulkan extensions:                                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~                                                                                                        VK_KHR_surface                                                                                                          VK_KHR_win32_surface                                                                                                    VK_KHR_external_memory_capabilities                                                                                     VK_KHR_external_semaphore_capabilities                                                                                  VK_KHR_external_fence_capabilities                                                                                      VK_KHR_get_physical_device_properties2                                                                                  VK_KHR_get_surface_capabilities2                                                                                        VK_KHR_device_group_creation                                                                                            VK_EXT_swapchain_colorspace                                                                                             VK_EXT_debug_report                                                                                                     VK_EXT_debug_utils                                                                                                                                                                                                                      Required GLFW extensions:                                                                                               ~~~~~~~~~~~~~~~~~~~~~~~~                                                                                                        VK_KHR_surface                                                                                                          VK_KHR_win32_surface                                                                                            VK_KHR_surface extension found!                                                                                         VK_KHR_win32_surface extension found!                                                                                                                                                                                                           Extension requirements fulfilled!                                                                                                                                                                                                               {########## Vulkan instance created. ##########}                                                                                                                                                                                                {########## Debug messenger setup. ##########}                                                                                                                                                                                                  {########## VkSurfaceKHR object created. ##########}                                                                                                                                                                                            Physical device set to: Intel(R) UHD Graphics 620                                                                       Physical device extension requirements met!                                                                                                                                                                                                     {########## Physical device picked. ##########}                                                                                                                                                                                                 {########## Logical device created. ##########}                                                                                                                                                                                                 Surface Format: 50, Color Space: 0                                                                                      Presentation Mode: 2                                                                                                    Swap Extent Width: 800, Swap Extent Height: 600                                                                                                                                                                                                 Number of swap chain images: 3                                                                                                                                                                                                                  {########## Swap chain created. ##########}                                                                                                                                                                                                     {########## Image views created. ##########}                                                                                                                                                                                                    {########## Render pass created. ##########}                                                                                                                                                                                                    shaders/vert.spv size is 1540 bytes.                                                                                                                                                                                                            shaders/frag.spv size is 608 bytes.                                                                                                                                                                                                             Vertex shader module created.                                                                                           Fragment shader module created.                                                                                         Vertex input format specified.                                                                                          Input assembly specified.                                                                                               Viewport and scissor rectangle specified.                                                                               Rasterizer specified.                                                                                                   Multisampling specified (disabled for now).                                                                             Depth & stencil tests specified (disabled for now).                                                                     Color blend attachment state specified.                                                                                 Color blend global settings specified.                                                                                  Dynamic states specified (disabled for now).                                                                            Pipeline layout created.                                                                                                                                                                                                                        {########## Graphics pipeline created. ##########}                                                                                                                                                                                              {########## Framebuffers created. ##########}                                                                                                                                                                                                   {########## Command pool created. ##########}                                                                                                                                                                                                   {########## Command buffers created. ##########}                                                                                                                                                                                                {########## Semaphores and fences created. ##########}                                                                   
+```text
+Available validation layers:
+~~~~~~~~~~~~~~~~~~~~~~~~
+        VK_LAYER_VALVE_steam_overlay
+        VK_LAYER_VALVE_steam_fossilize
+        VK_LAYER_LUNARG_api_dump
+        VK_LAYER_LUNARG_device_simulation
+        VK_LAYER_LUNARG_gfxreconstruct
+        VK_LAYER_KHRONOS_validation
+        VK_LAYER_LUNARG_monitor
+        VK_LAYER_LUNARG_screenshot
+        VK_LAYER_LUNARG_standard_validation
+VK_LAYER_KHRONOS_validation found!
+Validation layer requirements fulfilled!
+
+Available Vulkan extensions:
+~~~~~~~~~~~~~~~~~~~~~~~~
+        VK_KHR_surface
+        VK_KHR_win32_surface
+        VK_KHR_external_memory_capabilities
+        VK_KHR_external_semaphore_capabilities
+        VK_KHR_external_fence_capabilities
+        VK_KHR_get_physical_device_properties2
+        VK_KHR_get_surface_capabilities2
+        VK_KHR_device_group_creation
+        VK_EXT_swapchain_colorspace
+        VK_EXT_debug_report
+        VK_EXT_debug_utils
+
+Required GLFW extensions:
+~~~~~~~~~~~~~~~~~~~~~~~~
+        VK_KHR_surface
+        VK_KHR_win32_surface
+VK_KHR_surface extension found!
+VK_KHR_win32_surface extension found!
+
+Extension requirements fulfilled!
+
+{########## Vulkan instance created. ##########}
+
+{########## Debug messenger setup. ##########}
+
+{########## VkSurfaceKHR object created. ##########}
+
+Physical device set to: Intel(R) UHD Graphics 620
+Physical device extension requirements met!
+
+{########## Physical device picked. ##########}
+
+{########## Logical device created. ##########}
+
+Surface Format: 50, Color Space: 0
+Presentation Mode: 2
+Swap Extent Width: 800, Swap Extent Height: 600
+
+Number of swap chain images: 3
+
+{########## Swap chain created. ##########}
+
+{########## Image views created. ##########}
+
+{########## Render pass created. ##########}
+
+shaders/vert.spv size is 1540 bytes.
+
+shaders/frag.spv size is 608 bytes.
+
+Vertex shader module created.
+Fragment shader module created.
+Vertex input format specified.
+Input assembly specified.
+Viewport and scissor rectangle specified.
+Rasterizer specified.
+Multisampling specified (disabled for now).
+Depth & stencil tests specified (disabled for now).
+Color blend attachment state specified.
+Color blend global settings specified.
+Dynamic states specified (disabled for now).
+Pipeline layout created.
+
+{########## Graphics pipeline created. ##########}
+
+{########## Framebuffers created. ##########}
+
+{########## Command pool created. ##########}
+
+{########## Command buffers created. ##########}
+
+{########## Semaphores and fences created. ##########}
+ 
 ```
