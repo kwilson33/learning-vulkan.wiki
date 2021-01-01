@@ -1,5 +1,6 @@
 # Progress Today
 
+In the middle of:
 * [Drawing a triangle --> Drawing --> Rendering and presentation](https://vulkan-tutorial.com/Drawing_a_triangle/Drawing/Rendering_and_presentation)
 
 
@@ -29,3 +30,4 @@
    
 
 # See ya!
+Got distracted with family things, so I wasn't able to finish this page today.
